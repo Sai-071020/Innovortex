@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>INNOVORTEX | Engineering the Future</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-[#0a0a0c] text-white">
+
+<!-- NAVBAR -->
+<nav class="grid grid-cols-3 items-center p-6 border-b border-white/10 sticky top-0 bg-[#0a0a0c]/80 backdrop-blur-md z-50">
+    <div class="text-2xl font-black italic">INNOVORTEX</div>
+
+    <div class="flex justify-center gap-10 text-sm font-medium text-gray-400">
+        <a href="#electronics" class="hover:text-cyan-400">ELECTRONICS</a>
+        <a href="#iot" class="hover:text-purple-400">IOT SOLUTIONS</a>
+        <a href="#ml" class="hover:text-pink-400">ML MODELS</a>
+    </div>
+    <div></div>
+</nav>
+
+<!-- HEADER -->
+<header class="relative h-[80vh] flex items-center justify-center">
+    <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2070"
+             class="w-full h-full object-cover opacity-30">
+    </div>
+
+    <div class="relative text-center">
+        <h1 class="text-6xl md:text-8xl font-black">
+            ENGINEER YOUR
+            <span class="bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 text-transparent bg-clip-text">
+                VISIONS
+            </span>
+        </h1>
+        <p class="text-gray-300 italic mt-4">"Your choice to be best"</p>
+        <button class="px-8 py-3 border border-cyan-400 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-400 hover:text-black transition duration-300"><a href="https://drive.google.com/drive/folders/1GUZY5jnMyBjXtunUztHFoSLub1Ey5Vw3">Projects </a> </button>
+
+    </div>
+</header>
+
+<!-- FEATURED CARDS -->
+<section class="px-10 py-20">
+    <h2 class="text-3xl font-bold mb-10 flex items-center gap-4">
+        <span class="w-12 h-1 bg-cyan-500"></span> Featured Innovations
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- CARD 1 -->
+        <div class="bg-[#111114] rounded-2xl border border-white/10 hover:border-cyan-400 transition">
+            <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&q=80&w=800"
+                 class="h-48 w-full object-cover rounded-t-2xl">
+            <div class="p-6">
+                <span class="text-xs text-cyan-400">IOT HARDWARE</span>
+                <h3 class="text-xl font-bold mt-2">Vortex Node</h3>
+                <p class="text-gray-400 text-sm mt-2">
+                    Smart IoT gateway for industrial automation and sensing.
+                </p>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="bg-[#111114] rounded-2xl border border-white/10 hover:border-purple-400 transition">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
+                 class="h-48 w-full object-cover rounded-t-2xl">
+            <div class="p-6">
+                <span class="text-xs text-purple-400">ML MODELS</span>
+                <h3 class="text-xl font-bold mt-2">Neural Vision Kit</h3>
+                <p class="text-gray-400 text-sm mt-2">
+                    Edge-AI object detection and vision intelligence.
+                </p>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="bg-[#111114] rounded-2xl border border-white/10 hover:border-pink-400 transition">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
+                 class="h-48 w-full object-cover rounded-t-2xl">
+            <div class="p-6">
+                <span class="text-xs text-pink-400">ELECTRONICS</span>
+                <h3 class="text-xl font-bold mt-2">Logic Analyzer</h3>
+                <p class="text-gray-400 text-sm mt-2">
+                    High-speed debugging tool for embedded systems.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ELECTRONICS -->
+<section id="electronics" class="px-10 py-20">
+    <h2 class="text-4xl font-bold text-cyan-400 mb-4">Electronics</h2>
+    <p class="max-w-4xl text-gray-300">
+       At INNOVORTEX, we bridge the gap between theoretical circuitry and industrial-grade hardware. 
+       Our electronics ecosystem is built for the modular engineer. We don't just sell components.
+    we provide the architectural blueprints for the next generation of embedded systems, ensuring every solder joint brings you closer to technical perfection.
+</section>
+
+<!-- IOT -->
+<section id="iot" class="px-10 py-20 bg-[#0f0f13]">
+    <h2 class="text-4xl font-bold text-purple-400 mb-4">IoT Solutions</h2>
+    <p class="max-w-4xl text-gray-300">
+       At INNOVORTEX provides the stack—hardware, firmware, and dashboard—required to deploy seamless M2M (Machine-to-Machine) communication. 
+        We empower you to control the physical world from a digital interface.
+    </p>
+</section>
+
+<!-- ML -->
+<section id="ml" class="px-10 py-20">
+    <h2 class="text-4xl font-bold text-pink-400 mb-4">Machine Learning</h2>
+    <p class="max-w-4xl text-gray-300">
+        INNOVORTEX is bringing the power of the Neural Network to the Edge. 
+        Our ML hardware kits move beyond basic software, providing readymade, 
+        high-performance systems for Real-time Face Recognition, Posture Analytics, and Emotion Detection
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-white/10 bg-[#0a0a0c] px-10 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-gray-400">
+
+            <!-- Brand -->
+            <div>
+                <h3 class="text-xl font-black text-white italic">INNOVORTEX</h3>
+                <p class="mt-3 text-sm">
+                    Engineering next-gen electronics, IoT systems, and AI-powered solutions.
+                </p>
+                <p class="mt-2">
+                    <a href="mailto:innovortexx5@gmail.com"
+                       class="hover:text-red-400 transition">
+                        <i class="fas fa-envelope"></i> innovortexx5@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Services</h4>
+                <ul class="space-y-2 text-sm">
+                    <li class="hover:text-cyan-400 cursor-pointer">Electronics Design</li>
+                    <li class="hover:text-purple-400 cursor-pointer">IoT Solutions</li>
+                    <li class="hover:text-pink-400 cursor-pointer">ML Models</li>
+                </ul>
+            </div>
+
+            <!-- Social -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Connect</h4>
+                <div class="flex gap-4 text-lg">
+                    <a href="https://www.linkedin.com/in/innovortex-x-a62b45377"
+                       target="_blank"
+                       class="hover:text-cyan-400 transition">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/_innovortex.x_"
+                       target="_blank"
+                       class="hover:text-pink-400 transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center text-xs text-gray-500 mt-10">
+            © 2026 INNOVORTEX. All rights reserved.
+        </div>
+
+</footer>
+
+</body>
+</html>
+
